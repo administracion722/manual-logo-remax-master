@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual de Logo · RE/MAX Master</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F7F5EE; --black:#000000; --ink:#1a1a1a;
+    --red:#FF1200; --blue:#0043FF; --muted:#6a6a66; --line:#0000001a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Montserrat',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:920px;margin:0 auto;padding:0 22px 90px;}
+  .eyebrow{font-size:12px;font-weight:800;letter-spacing:2.5px;color:var(--red);text-transform:uppercase;}
+  h1{font-size:34px;font-weight:800;letter-spacing:0.5px;}
+  h2{font-size:24px;font-weight:800;margin:6px 0 18px;color:var(--ink);}
+  p{font-size:15px;color:#333;}
+  a{color:var(--red);}
+  .lead{font-size:16px;color:#444;max-width:680px;}
+  /* hero */
+  .hero{text-align:center;padding:64px 22px 40px;border-bottom:4px solid var(--red);}
+  .hero img{width:230px;max-width:70%;height:auto;}
+  .hero h1{margin-top:26px;}
+  .hero .sub{font-size:13px;font-weight:700;letter-spacing:2px;color:var(--red);margin-top:8px;text-transform:uppercase;}
+  /* sections */
+  section{padding:48px 0;border-bottom:1px solid var(--line);}
+  /* callout */
+  .callout{background:var(--ink);color:var(--cream);border-radius:16px;padding:28px 30px;margin:8px 0;}
+  .callout .eyebrow{color:#FF1200;}
+  .callout h2{color:var(--cream);}
+  .callout ul{list-style:none;display:grid;gap:10px;margin-top:8px;}
+  .callout li{font-size:14.5px;padding-left:22px;position:relative;color:#e9e7df;}
+  .callout li::before{content:"›";position:absolute;left:0;color:var(--red);font-weight:800;}
+  .callout b{color:#fff;}
+  /* grids */
+  .grid{display:grid;gap:16px;}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));}
+  .g4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));}
+  /* logo tiles */
+  .tile{border-radius:14px;overflow:hidden;border:1px solid var(--line);}
+  .tile .box{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:22px;}
+  .tile .box img{max-width:80%;max-height:80%;height:auto;object-fit:contain;}
+  .tile .cap{padding:11px 14px;font-size:13px;background:#fff;}
+  .tile .cap b{display:block;font-weight:700;}
+  .tile .cap span{color:var(--muted);font-size:12px;}
+  .light{background:var(--cream);}
+  .dark{background:var(--ink);}
+  /* anatomy */
+  .anat{display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:34px;margin-bottom:18px;}
+  .anat img{width:240px;max-width:70%;height:auto;}
+  .part{border-left:3px solid var(--red);padding:4px 0 4px 14px;}
+  .part b{display:block;font-size:15px;}
+  .part span{font-size:13px;color:var(--muted);}
+  /* rules list */
+  .rules{display:grid;gap:12px;}
+  .rules .r{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;}
+  .rules .r .ic{color:var(--red);font-weight:800;font-size:18px;line-height:1.2;}
+  .rules .r p{font-size:14px;margin:0;}
+  .rules .r b{font-weight:700;}
+  /* palette */
+  .sw{border-radius:14px;overflow:hidden;border:1px solid var(--line);cursor:pointer;background:#fff;}
+  .sw .chip{height:84px;}
+  .sw .meta{padding:11px 14px;}
+  .sw .meta b{font-size:14px;font-weight:700;}
+  .sw .meta .hex{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;}
+  .sw .meta .copy{font-size:11px;color:var(--red);font-weight:700;opacity:0;transition:opacity .15s;}
+  .sw:hover .meta .copy{opacity:1;}
+  /* safe area */
+  .safe{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:34px;text-align:center;}
+  .safe .frame{display:inline-block;border:2px dashed var(--red);border-radius:10px;padding:30px;}
+  .safe .frame img{width:200px;max-width:60vw;height:auto;}
+  .safe .note{font-size:13px;color:var(--muted);margin-top:14px;}
+  /* don'ts */
+  .dont{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--cream);}
+  .dont .box{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:22px;overflow:hidden;}
+  .dont .box img{width:70%;height:auto;}
+  .dont .x{position:absolute;top:10px;right:10px;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;}
+  .dont .cap{padding:10px 14px;font-size:13px;background:#fff;color:#333;}
+  /* file tree */
+  pre{background:var(--ink);color:#e9e7df;border-radius:14px;padding:20px 22px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.7;overflow:auto;}
+  .foot{text-align:center;padding:40px 0 0;color:var(--muted);font-size:13px;}
+  .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;color:var(--red);border:1px solid var(--red);border-radius:20px;padding:3px 11px;text-transform:uppercase;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="listos-para-usar/master_vertical_fondo-claro.png" alt="Logo RE/MAX Master, versión vertical">
+  <h1>Manual de Logo</h1>
+  <div class="sub">RE/MAX Master · Identidad de marca</div>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <div class="callout">
+      <div class="eyebrow">Lo mínimo · tarjeta para el creador</div>
+      <h2>Lo que hay que saber siempre</h2>
+      <ul>
+        <li>El logo es una <b>pieza bloqueada</b>: se <b>elige</b> un archivo terminado, <b>nunca se ensambla</b> con partes sueltas.</li>
+        <li>3 partes; <b>solo "MASTER" se personaliza</b> — fuente <b>Gotham Bold</b>, <b>monocromo</b> (negro sobre claro, crema sobre oscuro).</li>
+        <li><b>Por formato:</b> ancho → horizontal · cuadrado/alto/perfil → vertical · espacio mínimo/avatar → isotipo.</li>
+        <li><b>Por fondo:</b> claro → versión negra · oscuro → versión crema.</li>
+        <li><b>Nunca:</b> mover o alterar el globo o "REMAX", recolorear, estirar, rotar, cambiar la fuente de "MASTER", poner ®.</li>
+        <li><b>Regla de IA crítica:</b> el logo <b>no se ingresa a herramientas de IA generativa</b> — se genera la imagen <b>sin marca</b> y el logo se agrega manualmente después.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Anatomía</div>
+    <h2>3 partes · solo "MASTER" se personaliza</h2>
+    <div class="anat">
+      <img src="listos-para-usar/master_horizontal_fondo-claro.png" alt="Lockup RE/MAX Master horizontal">
+      <div class="grid g3" style="flex:1;min-width:260px;">
+        <div class="part"><b>Globo</b><span>IP de RE/MAX · siempre a color · a la izquierda · no se mueve ni se recolorea.</span></div>
+        <div class="part"><b>REMAX</b><span>IP registrada · mayúsculas · no se altera ni su interletrado.</span></div>
+        <div class="part"><b>MASTER</b><span>Lo único personalizable · Gotham Bold · monocromo · 50–100 % de la altura de "REMAX".</span></div>
+      </div>
+    </div>
+    <p class="lead">El globo y "REMAX" son propiedad de RE/MAX y no se tocan. La oficina solo define "MASTER".</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">Versiones · el kit bloqueado</div>
+    <h2>Se elige una pieza, no se ensambla</h2>
+    <div class="grid g4">
+      <div class="tile"><div class="box light"><img src="listos-para-usar/master_vertical_fondo-claro.png" alt="Vertical claro"></div><div class="cap"><b>Vertical</b><span>fondo claro · negro</span></div></div>
+      <div class="tile"><div class="box dark"><img src="listos-para-usar/master_vertical_fondo-oscuro.png" alt="Vertical oscuro"></div><div class="cap"><b>Vertical</b><span>fondo oscuro · crema</span></div></div>
+      <div class="tile"><div class="box light"><img src="listos-para-usar/master_horizontal_fondo-claro.png" alt="Horizontal claro"></div><div class="cap"><b>Horizontal</b><span>fondo claro · negro</span></div></div>
+      <div class="tile"><div class="box dark"><img src="listos-para-usar/master_horizontal_fondo-oscuro.png" alt="Horizontal oscuro"></div><div class="cap"><b>Horizontal</b><span>fondo oscuro · crema</span></div></div>
+      <div class="tile"><div class="box dark"><img src="listos-para-usar/isotipo-globo.png" alt="Isotipo globo"></div><div class="cap"><b>Isotipo</b><span>globo · avatar/perfil</span></div></div>
+    </div>
+    <p class="lead" style="margin-top:16px;">Todas: monocromo, sin ®, crema #F7F5EE. PNG en <code>listos-para-usar/</code> · SVG en <code>master-vector/</code>.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">Cómo elegir</div>
+    <h2>Una regla simple para el creador</h2>
+    <div class="grid g2">
+      <div class="rules">
+        <div class="r"><span class="ic">1</span><p><b>Por formato.</b> Ancho/banner → <b>horizontal</b>. Cuadrado, alto, perfil → <b>vertical</b>. Espacio mínimo, avatar, marca de agua → <b>isotipo</b>.</p></div>
+      </div>
+      <div class="rules">
+        <div class="r"><span class="ic">2</span><p><b>Por fondo.</b> Claro → versión <b>negra</b> (<code>…fondo-claro</code>). Oscuro o foto oscura → versión <b>crema</b> (<code>…fondo-oscuro</code>).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Reglas del nombre de oficina</div>
+    <h2>No negociables</h2>
+    <div class="rules">
+      <div class="r"><span class="ic">▪</span><p><b>"MASTER" = 50–100 %</b> de la altura de "REMAX" (medido por mayúsculas).</p></div>
+      <div class="r"><span class="ic">▪</span><p><b>Separación REMAX ↔ MASTER:</b> mínimo el ancho del trazo vertical de la "M", máximo 3×.</p></div>
+      <div class="r"><span class="ic">▪</span><p><b>Fuente:</b> Gotham Bold (primaria oficial RE/MAX; el nombre de oficina es decisión de la oficina).</p></div>
+      <div class="r"><span class="ic">▪</span><p><b>Color:</b> monocromo — negro sobre fondo claro, crema sobre fondo oscuro. Nunca azul.</p></div>
+      <div class="r"><span class="ic">▪</span><p><b>Sin ®</b> en el logo de oficina (el ® solo acompaña a "REMAX" suelto).</p></div>
+      <div class="r"><span class="ic">▪</span><p><b>El globo siempre a color</b> y a la izquierda; nunca se mueve ni se recolorea.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Paleta</div>
+    <h2>Colores de marca · códigos exactos</h2>
+    <p class="lead" style="margin-bottom:18px;">Nunca aproximaciones. Clic para copiar. Paleta completa en <code>remax-constraints.md</code>.</p>
+    <div class="grid g4">
+      <div class="sw" data-hex="#F7F5EE"><div class="chip" style="background:#F7F5EE;border-bottom:1px solid var(--line);"></div><div class="meta"><b>Cream</b><div class="hex">#F7F5EE</div><div class="copy">copiar ↗</div></div></div>
+      <div class="sw" data-hex="#000000"><div class="chip" style="background:#000000;"></div><div class="meta"><b>Black</b><div class="hex">#000000</div><div class="copy">copiar ↗</div></div></div>
+      <div class="sw" data-hex="#FF1200"><div class="chip" style="background:#FF1200;"></div><div class="meta"><b>Primary Red</b><div class="hex">#FF1200</div><div class="copy">copiar ↗</div></div></div>
+      <div class="sw" data-hex="#0043FF"><div class="chip" style="background:#0043FF;"></div><div class="meta"><b>Primary Blue</b><div class="hex">#0043FF</div><div class="copy">copiar ↗</div></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Área de seguridad y tamaño mínimo</div>
+    <h2>Deja respirar el logo</h2>
+    <div class="grid g2" style="align-items:center;">
+      <div class="safe">
+        <div class="frame"><img src="listos-para-usar/master_horizontal_fondo-claro.png" alt="Área de seguridad del logo"></div>
+        <div class="note">Margen libre = <b>½ de la altura de la "X"</b> de "REMAX", por los 4 lados. Nada entra ahí.</div>
+      </div>
+      <div class="rules">
+        <div class="r"><span class="ic">▪</span><p><b>Tamaño mínimo digital:</b> ~80 px el logo · ~24 px el isotipo.</p></div>
+        <div class="r"><span class="ic">▪</span><p><b>Fondos:</b> claros u oscuros; sobre foto <b>solo con contraste suficiente</b>.</p></div>
+        <div class="r"><span class="ic">▪</span><p><b>Monocromático sin globo:</b> cuando se necesite B&N, se usa el logotipo <b>sin</b> globo (el globo nunca se pasa a B&N).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Usos incorrectos</div>
+    <h2>Lo que rompe la marca</h2>
+    <div class="grid g4">
+      <div class="dont"><div class="box"><img src="listos-para-usar/master_horizontal_fondo-claro.png" style="transform:scaleX(1.7);" alt=""></div><div class="x">✗</div><div class="cap">No estirar ni deformar</div></div>
+      <div class="dont"><div class="box"><img src="listos-para-usar/master_horizontal_fondo-claro.png" style="transform:rotate(9deg);" alt=""></div><div class="x">✗</div><div class="cap">No rotar ni inclinar</div></div>
+      <div class="dont"><div class="box"><img src="listos-para-usar/master_horizontal_fondo-claro.png" style="filter:hue-rotate(120deg) saturate(2.2);" alt=""></div><div class="x">✗</div><div class="cap">No recolorear el globo</div></div>
+      <div class="dont"><div class="box"><img src="listos-para-usar/master_horizontal_fondo-claro.png" style="opacity:0.4;" alt=""></div><div class="x">✗</div><div class="cap">No bajar la opacidad</div></div>
+    </div>
+    <p class="lead" style="margin-top:16px;">Tampoco: alterar "REMAX" o el globo · cambiar la fuente de "MASTER" · armar el lockup con partes sueltas · poner ® en el logo de oficina.</p>
+  </section>
+
+  <section>
+    <div class="callout">
+      <div class="eyebrow">Regla crítica de IA generativa</div>
+      <h2>El logo no entra a la IA</h2>
+      <p style="color:#e9e7df;font-size:15.5px;">La marca, marcas registradas y materiales de RE/MAX <b style="color:#fff;">no pueden ingresarse a herramientas de IA generativa</b>. Flujo permitido: generar la imagen con IA <b style="color:#fff;">sin marca</b> → agregar el logo manualmente <b style="color:#fff;">después</b>.</p>
+    </div>
+  </section>
+
+  <section style="border-bottom:none;">
+    <div class="eyebrow">Archivos y formatos</div>
+    <h2>Dónde está cada cosa</h2>
+    <pre>logo/
+├── logo-manual.md          ← la fuente (markdown)
+├── logo-manual-visual.html ← este manual visual
+├── listos-para-usar/       ← PNG transparente · lo que usa el creador
+├── master-vector/          ← SVG · escalar / imprenta
+└── official-remax-2025/    ← respaldo oficial RE/MAX (.zip)</pre>
+    <div class="rules" style="margin-top:16px;">
+      <div class="r"><span class="ic">▪</span><p><b>PNG transparente</b> = digital (creadores de contenido).</p></div>
+      <div class="r"><span class="ic">▪</span><p><b>SVG / AI / EPS</b> = vector e imprenta (archivo).</p></div>
+      <div class="r"><span class="ic">▪</span><p><b>JPG / PPTX</b> = no se usan para el logo.</p></div>
+    </div>
+  </section>
+
+  <div class="foot">
+    <span class="tag">RE/MAX Master</span>
+    <p style="margin-top:12px;">Manual de Logo · exportación visual de <code>logo-manual.md</code> · jun-2026.<br>Fuente de verdad = el markdown. Reglas duras de RE/MAX en <code>remax-constraints.md</code>.</p>
+  </div>
+
+</div>
+
+<script>
+  document.querySelectorAll('.sw').forEach(function(el){
+    el.addEventListener('click', function(){
+      var hex = el.getAttribute('data-hex');
+      navigator.clipboard.writeText(hex).then(function(){
+        var c = el.querySelector('.copy');
+        var prev = c.textContent;
+        c.style.opacity = '1';
+        c.textContent = 'copiado ✓';
+        setTimeout(function(){ c.textContent = prev; c.style.opacity=''; }, 1200);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
